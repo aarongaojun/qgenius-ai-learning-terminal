@@ -1,0 +1,86 @@
+.qailt-admin .qailt-form-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  margin-top: 16px;
+}
+.qailt-admin .qailt-panel {
+  background: #fff;
+  border: 1px solid #dcdcde;
+  margin: 16px 0;
+  padding: 16px;
+}
+.qailt-admin .qailt-panel h2 {
+  margin-top: 0;
+}
+.qailt-admin .qailt-field {
+  display: block;
+  margin-bottom: 14px;
+}
+.qailt-admin .qailt-field span {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.qailt-admin input[type="text"],
+.qailt-admin input[type="password"],
+.qailt-admin select,
+.qailt-admin textarea {
+  box-sizing: border-box;
+  max-width: 100%;
+  width: 100%;
+}
+.qailt-admin textarea {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.qailt-admin .qailt-check {
+  display: block;
+  margin: 9px 0;
+}
+.qailt-admin .qailt-constant-status,
+.qailt-admin .qailt-test-links {
+  margin: 12px 0;
+}
+.qailt-admin .qailt-test-links .button {
+  margin: 0 4px 6px 0;
+}
+.qailt-log-filter {
+  align-items: end;
+  background: #fff;
+  border: 1px solid #dcdcde;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+  padding: 12px;
+}
+.qailt-log-filter label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.qailt-summary-cards {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  margin: 16px 0;
+}
+.qailt-summary-cards div {
+  background: #fff;
+  border: 1px solid #dcdcde;
+  padding: 14px;
+}
+.qailt-summary-cards strong {
+  display: block;
+  font-size: 22px;
+  line-height: 1.2;
+}
+.qailt-summary-cards span {
+  color: #646970;
+}
+.qailt-logs pre {
+  max-height: 90px;
+  max-width: 280px;
+  overflow: auto;
+  white-space: pre-wrap;
+}

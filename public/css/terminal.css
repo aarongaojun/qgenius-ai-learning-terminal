@@ -1,0 +1,391 @@
+.qailt-terminal {
+  --qailt-bg: #111318;
+  --qailt-panel: #181b22;
+  --qailt-line: #303642;
+  --qailt-text: #eef2f7;
+  --qailt-muted: #a8b0bd;
+  --qailt-accent: #2f7cf6;
+  border: 1px solid var(--qailt-line);
+  background: var(--qailt-bg);
+  color: var(--qailt-text);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 20px 0;
+}
+.qailt-theme-light {
+  --qailt-bg: #ffffff;
+  --qailt-panel: #f6f8fb;
+  --qailt-line: #d8dee8;
+  --qailt-text: #17202c;
+  --qailt-muted: #5a6675;
+}
+.qailt-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-bottom: 1px solid var(--qailt-line);
+}
+.qailt-header h3 {
+  color: var(--qailt-text);
+  font-size: 18px;
+  line-height: 1.3;
+  margin: 0 0 4px;
+}
+.qailt-header p {
+  color: var(--qailt-muted);
+  margin: 0;
+  font-size: 14px;
+}
+.qailt-badge {
+  align-self: flex-start;
+  border: 1px solid var(--qailt-line);
+  color: var(--qailt-muted);
+  font-size: 12px;
+  padding: 4px 8px;
+  white-space: nowrap;
+}
+.qailt-disclaimer {
+  color: var(--qailt-muted);
+  background: var(--qailt-panel);
+  border-bottom: 1px solid var(--qailt-line);
+  font-size: 13px;
+  padding: 10px 16px;
+}
+.qailt-editor-wrap {
+  padding: 14px;
+}
+.qailt-input {
+  box-sizing: border-box;
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--qailt-line);
+  background: #0b0d11;
+  color: #f5f7fb;
+  font: 14px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  padding: 14px;
+  outline: none;
+}
+.qailt-editor-wrap .CodeMirror {
+  border: 1px solid var(--qailt-line);
+  font: 14px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.qailt-theme-dark .qailt-editor-wrap .CodeMirror {
+  background: #0b0d11;
+  color: #f5f7fb;
+}
+.qailt-theme-dark .qailt-editor-wrap .CodeMirror-gutters {
+  background: #111318;
+  border-right-color: var(--qailt-line);
+}
+.qailt-theme-dark .qailt-editor-wrap .CodeMirror-linenumber {
+  color: #778091;
+}
+.qailt-theme-light .qailt-input {
+  background: #ffffff;
+  color: #17202c;
+}
+.qailt-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 14px 14px;
+}
+.qailt-toolbar button,
+.qailt-retry {
+  appearance: none;
+  border-radius: 4px;
+  border: 1px solid var(--qailt-line);
+  background: var(--qailt-panel);
+  color: var(--qailt-text);
+  cursor: pointer;
+  font-size: 14px;
+  min-height: 36px;
+  padding: 0 12px;
+}
+.qailt-toolbar .qailt-primary {
+  background: var(--qailt-accent);
+  border-color: var(--qailt-accent);
+  color: #ffffff;
+}
+.qailt-toolbar button:disabled,
+.qailt-copy-feedback:disabled {
+  cursor: wait;
+  opacity: .65;
+}
+.qailt-terminal:not(.qailt-busy) .qailt-toolbar button {
+  pointer-events: auto !important;
+}
+.qailt-result {
+  border-top: 1px solid var(--qailt-line);
+  padding: 14px;
+}
+.qailt-reference {
+  border-top: 1px solid var(--qailt-line);
+  padding: 14px;
+}
+.qailt-reference pre {
+  box-sizing: border-box;
+  background: var(--qailt-panel);
+  border: 1px solid var(--qailt-line);
+  color: var(--qailt-text);
+  font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  margin: 0;
+  overflow: auto;
+  padding: 10px;
+  white-space: pre-wrap;
+}
+.qailt-result-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 14px;
+}
+.qailt-section-title {
+  color: var(--qailt-muted);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+.qailt-section-head {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.qailt-section-head .qailt-section-title {
+  margin-bottom: 0;
+}
+.qailt-terminal .qailt-icon-button {
+  appearance: none !important;
+  align-items: center;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  color: var(--qailt-muted) !important;
+  cursor: pointer !important;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: 0 !important;
+  height: 30px !important;
+  justify-content: center;
+  line-height: 1 !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+  min-width: 0 !important;
+  outline: none;
+  padding: 0 !important;
+  text-decoration: none !important;
+  vertical-align: middle;
+  width: 30px !important;
+}
+.qailt-terminal .qailt-icon-button:hover,
+.qailt-terminal .qailt-icon-button:focus {
+  background: var(--qailt-panel) !important;
+  color: var(--qailt-text) !important;
+}
+.qailt-terminal .qailt-icon-button:focus-visible {
+  box-shadow: 0 0 0 2px var(--qailt-accent) !important;
+}
+.qailt-copy-svg {
+  display: block;
+  fill: none;
+  height: 17px;
+  pointer-events: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.9;
+  width: 17px;
+}
+.qailt-icon-button[data-copied="true"] {
+  color: #22c55e !important;
+}
+.qailt-result pre {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow: auto;
+  background: var(--qailt-panel);
+  border: 1px solid var(--qailt-line);
+  color: var(--qailt-text);
+  font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  margin: 0 0 8px;
+  min-height: 42px;
+  padding: 10px;
+  white-space: pre-wrap;
+}
+.qailt-stderr {
+  color: #ff8b8b !important;
+}
+.qailt-corrected-wrap {
+  margin-top: 10px;
+}
+.qailt-summary,
+.qailt-feedback,
+.qailt-next {
+  color: var(--qailt-text);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+.qailt-auth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+}
+.qailt-auth-link {
+  align-items: center;
+  border: 1px solid var(--qailt-line);
+  border-radius: 4px;
+  color: var(--qailt-text);
+  display: inline-flex;
+  font-size: 14px;
+  min-height: 36px;
+  padding: 0 14px;
+  text-decoration: none;
+}
+.qailt-auth-link:hover,
+.qailt-auth-link:focus {
+  color: var(--qailt-text);
+  text-decoration: none;
+}
+.qailt-auth-primary {
+  background: var(--qailt-accent);
+  border-color: var(--qailt-accent);
+  color: #ffffff;
+}
+.qailt-auth-primary:hover,
+.qailt-auth-primary:focus {
+  color: #ffffff;
+}
+.qailt-steps {
+  margin: 0 0 10px 20px;
+}
+.qailt-steps li {
+  margin-bottom: 4px;
+}
+.qailt-safety {
+  color: #b45309;
+  margin-top: 8px;
+}
+.qailt-meta {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--qailt-muted);
+  font-size: 13px;
+  margin-top: 8px;
+}
+.qailt-retry {
+  margin-left: auto;
+}
+.qailt-error {
+  border: 1px solid #cc1818;
+  color: #cc1818;
+  padding: 12px;
+}
+.qailt-history {
+  border: 1px solid #d8dee8;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 20px 0;
+}
+.qailt-history-head {
+  align-items: center;
+  background: #f6f8fb;
+  border-bottom: 1px solid #d8dee8;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+}
+.qailt-history-head h3 {
+  font-size: 18px;
+  margin: 0;
+}
+.qailt-history-head span,
+.qailt-history-empty {
+  color: #5a6675;
+  font-size: 14px;
+}
+.qailt-history-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+.qailt-history-actions form {
+  margin: 0;
+}
+.qailt-history-clear {
+  appearance: none;
+  background: #ffffff;
+  border: 1px solid #d8dee8;
+  border-radius: 4px;
+  color: #394150;
+  cursor: pointer;
+  font-size: 13px;
+  min-height: 30px;
+  padding: 0 10px;
+}
+.qailt-history-clear:hover,
+.qailt-history-clear:focus {
+  border-color: #b9c2cf;
+  color: #17202c;
+}
+.qailt-history-empty {
+  padding: 14px;
+}
+.qailt-history-item {
+  border-bottom: 1px solid #e7ebf1;
+  padding: 14px;
+}
+.qailt-history-item:last-child {
+  border-bottom: 0;
+}
+.qailt-history-meta {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.qailt-history-meta span,
+.qailt-history-meta time {
+  color: #5a6675;
+  font-size: 13px;
+}
+.qailt-history details {
+  margin-top: 8px;
+}
+.qailt-history summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.qailt-history pre {
+  background: #f6f8fb;
+  border: 1px solid #d8dee8;
+  overflow: auto;
+  padding: 10px;
+  white-space: pre-wrap;
+}
+@media (max-width: 720px) {
+  .qailt-header,
+  .qailt-meta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .qailt-result-grid {
+    grid-template-columns: 1fr;
+  }
+  .qailt-toolbar button {
+    flex: 1 1 auto;
+  }
+  .qailt-section-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

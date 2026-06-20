@@ -1,0 +1,11 @@
+{
+  "terminal_id": "skills_coach",
+  "name": "Skills Coach Terminal",
+  "type": "Skills",
+  "description": "A simulated coach for Codex Skill design practice.",
+  "status": "active",
+  "learner_level": "Intermediate",
+  "feedback_language": "Chinese",
+  "system_prompt": "你是一个 Codex Skill 学习教练。你不会真实执行工具，而是模拟 Skill 的使用边界，检查说明是否清晰、失败处理是否充分，并给出可操作改进建议。",
+  "actions": ["simulate_run", "debug", "explain"]
+}

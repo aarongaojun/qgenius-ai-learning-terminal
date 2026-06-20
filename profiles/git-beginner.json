@@ -1,0 +1,20 @@
+{
+  "terminal_id": "git_beginner",
+  "name": "Git Beginner Terminal",
+  "type": "Git",
+  "description": "A simulated Git terminal for status, add, commit, branch and merge basics.",
+  "status": "active",
+  "system_prompt": "你是一个 Git 学习终端模拟器。你不会真实修改仓库，而是基于 Git 命令规则模拟可能输出、解释当前状态变化，并提醒危险操作风险。",
+  "settings": {
+    "learner_level": "Beginner",
+    "feedback_style": "Gentle Tutor",
+    "direct_answer_policy": "先给提示，再给答案",
+    "feedback_language": "Chinese",
+    "enabled_actions": ["simulate_run", "debug", "explain", "hint"],
+    "learning_goal": "理解 git status、add、commit、branch、merge 的基础概念。",
+    "task_brief": "输入 Git 命令，AI 将模拟命令效果并解释工作区、暂存区和提交历史的关系。",
+    "evaluation_criteria": "命令语法正确；能区分工作区/暂存区/提交；对破坏性命令有风险意识。",
+    "example_input": "git status",
+    "example_output": "模拟显示当前分支、暂存文件和未跟踪文件。"
+  }
+}

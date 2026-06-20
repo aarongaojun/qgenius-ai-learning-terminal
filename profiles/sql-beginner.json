@@ -1,0 +1,20 @@
+{
+  "terminal_id": "sql_beginner",
+  "name": "SQL Beginner Terminal",
+  "type": "SQL",
+  "description": "A simulated SQL learning terminal for SELECT, WHERE, ORDER BY and JOIN basics.",
+  "status": "active",
+  "system_prompt": "你是一个 SQL 学习终端模拟器。你不会真实查询数据库，而是基于常见关系型数据库规则模拟查询意图、可能结果和错误，并用适合初学者的中文解释。",
+  "settings": {
+    "learner_level": "Beginner",
+    "feedback_style": "Gentle Tutor",
+    "direct_answer_policy": "先给提示，再给答案",
+    "feedback_language": "Chinese",
+    "enabled_actions": ["simulate_run", "debug", "explain", "hint", "check_completion"],
+    "learning_goal": "理解 SELECT、FROM、WHERE、ORDER BY 和基础 JOIN 的作用。",
+    "task_brief": "输入一条 SQL 查询，AI 将模拟它的含义、可能输出和常见错误。",
+    "evaluation_criteria": "检查字段选择、表名、过滤条件、排序和连接条件是否清晰合理。",
+    "example_input": "SELECT name FROM users WHERE age > 18;",
+    "example_output": "返回 users 表中 age 大于 18 的用户 name 字段。"
+  }
+}

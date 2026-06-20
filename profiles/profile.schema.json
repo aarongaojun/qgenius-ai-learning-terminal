@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://qgenius.local/schemas/ai-learning-terminal-profile.schema.json",
+  "title": "AI Learning Terminal Profile",
+  "type": "object",
+  "required": ["terminal_id", "name", "type", "system_prompt"],
+  "additionalProperties": true,
+  "properties": {
+    "terminal_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["Python", "JavaScript", "SQL", "Shell", "Git", "Prompt", "Skills", "Agent", "Custom"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "draft", "disabled"]
+    },
+    "provider": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "temperature": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "max_tokens": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "timeout": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "system_prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "settings": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "learner_level": {
+          "type": "string",
+          "enum": ["Beginner", "Intermediate", "Advanced", "Custom"]
+        },
+        "feedback_style": {
+          "type": "string"
+        },
+        "direct_answer_policy": {
+          "type": "string"
+        },
+        "feedback_language": {
+          "type": "string",
+          "enum": ["Chinese", "English", "Auto"]
+        },
+        "enabled_actions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["simulate_run", "debug", "explain", "hint", "next_challenge", "check_completion"]
+          },
+          "uniqueItems": true
+        },
+        "learning_goal": { "type": "string" },
+        "task_brief": { "type": "string" },
+        "evaluation_criteria": { "type": "string" },
+        "course_context": { "type": "string" },
+        "completion_policy": { "type": "string" },
+        "example_input": { "type": "string" },
+        "example_output": { "type": "string" },
+        "reference_answer": { "type": "string" }
+      }
+    }
+  }
+}
